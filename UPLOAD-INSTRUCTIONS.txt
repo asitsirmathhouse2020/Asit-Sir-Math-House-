@@ -1,0 +1,21 @@
+ASIT SIR MATH HOUSE — IMAGE FIX
+
+This ZIP contains the two images with the exact filenames and folder paths
+already referenced by your current index.html:
+
+assets/hero_asit_sir.jpg
+assets/students_small.jpg
+
+HOW TO UPLOAD:
+1. Open your GitHub repository:
+   asitsirmathhouse2020/Asit-Sir-Math-House-
+2. Open the "Add file" menu and choose "Upload files".
+3. Open this ZIP on your device (extract it first).
+4. Upload the complete "assets" folder so both image files appear inside
+   an "assets" folder at the repository root.
+5. Commit the upload to the main branch.
+6. Wait for GitHub Pages to deploy, then refresh your website.
+
+IMPORTANT:
+Do not upload the ZIP itself as a substitute for the extracted assets folder.
+Do not rename the two image files. The filenames and folder are case-sensitive.
